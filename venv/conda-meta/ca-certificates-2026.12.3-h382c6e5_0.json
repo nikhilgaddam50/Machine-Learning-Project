@@ -1,0 +1,57 @@
+{
+  "build": "h382c6e5_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+  "constrains": [],
+  "depends": [
+    "__win"
+  ],
+  "extracted_package_dir": "C:\\Users\\SUNITA\\anaconda3\\pkgs\\ca-certificates-2026.12.3-h382c6e5_0",
+  "features": "",
+  "files": [
+    "Library/ssl/cacert.pem",
+    "Library/ssl/cert.pem",
+    ".nonadmin"
+  ],
+  "fn": "ca-certificates-2026.12.3-h382c6e5_0.conda",
+  "legacy_bz2_md5": "9b7b2fb965c9527ff1307eb6f2c14b34",
+  "legacy_bz2_size": 144886,
+  "license": "MPL-2.0",
+  "license_family": "Other",
+  "link": {
+    "source": "C:\\Users\\SUNITA\\anaconda3\\pkgs\\ca-certificates-2026.12.3-h382c6e5_0",
+    "type": 1
+  },
+  "md5": "698a384a1b6cfc78bb80bd2ebaabbe6b",
+  "name": "ca-certificates",
+  "noarch": "generic",
+  "package_tarball_full_path": "C:\\Users\\SUNITA\\anaconda3\\pkgs\\ca-certificates-2026.12.3-h382c6e5_0.conda",
+  "package_type": "noarch_generic",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "Library/ssl/cacert.pem",
+        "path_type": "hardlink",
+        "sha256": "e356a5219f234da64b8589947e3a6f1ed9fc0906358c8d354d804bf3c0ff2f12",
+        "sha256_in_prefix": "e356a5219f234da64b8589947e3a6f1ed9fc0906358c8d354d804bf3c0ff2f12",
+        "size_in_bytes": 189475
+      },
+      {
+        "_path": "Library/ssl/cert.pem",
+        "path_type": "hardlink",
+        "sha256": "e356a5219f234da64b8589947e3a6f1ed9fc0906358c8d354d804bf3c0ff2f12",
+        "sha256_in_prefix": "e356a5219f234da64b8589947e3a6f1ed9fc0906358c8d354d804bf3c0ff2f12",
+        "size_in_bytes": 189475
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "None",
+  "sha256": "ad1a1f7e1a2021603c1c03d3a6dfaf1101124a673629332578fd69e420212676",
+  "size": 112639,
+  "subdir": "noarch",
+  "timestamp": 1797268157690,
+  "track_features": "",
+  "url": "https://repo.anaconda.com/pkgs/main/noarch/ca-certificates-2026.12.3-h382c6e5_0.conda",
+  "version": "2026.12.3"
+}
